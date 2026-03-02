@@ -24,6 +24,7 @@ function afficherMeteo() {
           document.getElementById("loader").style.display = "none";
 
           let conseils = [];
+          let score = 0;
 
           // Logique climat ivoirien
           if (temp > 37) {
@@ -100,3 +101,4 @@ window.onclick = (event) => {
 };
 
 /////
+
